@@ -17,7 +17,7 @@ A escolha das tecnologias foi feita considerando simplicidade de desenvolvimento
 - Framework Backend: `FastAPI`  
 - Banco de Dados: `PostgreSQL`  
 - Frontend Mobile: 
-- Integração com IA: `LLMs via API + abordagem RAG`  
+- Integração com IA: `Gemini via API + abordagem RAG`  
 
 ---
 
