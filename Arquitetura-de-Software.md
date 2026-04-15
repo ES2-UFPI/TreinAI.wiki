@@ -19,8 +19,6 @@ A escolha das tecnologias foi feita considerando simplicidade de desenvolvimento
 - Frontend Mobile: 
 - Integração com IA: `Gemini via API + abordagem RAG`  
 
----
-
 ## Python (Backend + IA)
 
 O Python foi escolhido como linguagem principal por permitir concentrar tanto a lógica de backend quanto a parte de inteligência artificial em um único ambiente.
@@ -28,8 +26,6 @@ O Python foi escolhido como linguagem principal por permitir concentrar tanto a 
 - Evita múltiplas linguagens no backend
 - Ecossistema forte para IA
 - Facilidade de desenvolvimento e prototipação
-
----
 
 ## FastAPI
 
@@ -44,8 +40,6 @@ O FastAPI será utilizado como framework backend para construção da API.
   - Mais leve que Django para o escopo do projeto
   - Melhor integração com serviços de IA
 
----
-
 ## PostgreSQL
 
 O PostgreSQL será utilizado como banco de dados relacional.
@@ -58,8 +52,6 @@ O PostgreSQL será utilizado como banco de dados relacional.
   - Familiaridade do time
   - Suporte a consultas mais complexas
 
----
-
 ## Frontend Mobile
 
 O frontend será desenvolvido com foco em dispositivos móveis
@@ -67,8 +59,6 @@ O frontend será desenvolvido com foco em dispositivos móveis
 
 - Melhor aderência ao uso do app no dia a dia
 - Experiência mais adequada para o usuário
-
----
 
 ## Integração com IA (LLM + RAG)
 
