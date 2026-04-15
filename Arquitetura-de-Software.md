@@ -1,13 +1,13 @@
-# Visão geral:
+# Visão geral
 lorem ipsum dolor
 
-# Detalhamento dos módulos:
+# Detalhamento dos módulos
 lorem ipsum dolor
 
-# Diagrama de implantação:
+# Diagrama de implantação
 lorem ipsum 
 
-# Definição Tecnológica:
+# Definição Tecnológica
 
 A escolha das tecnologias foi feita considerando simplicidade de desenvolvimento, integração com IA e facilidade de manutenção pelo time.
 
