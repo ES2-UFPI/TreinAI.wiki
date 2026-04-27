@@ -1,8 +1,134 @@
 # Visão geral
 lorem ipsum dolor
 
-# Detalhamento dos módulos
-lorem ipsum dolor
+# Detalhamento dos Módulos
+
+## Módulo: Controller (Camada de Entrada)
+
+### Responsabilidade
+Receber requisições do usuário (frontend) e delegar para os serviços apropriados.
+
+### Funcionalidades
+- Receber dados de onboarding
+- Solicitar geração de treino
+- Registrar execução de treino
+- Receber feedback do usuário
+
+## Módulo: `WorkoutService`
+
+### Responsabilidade
+Orquestrar todas as operações relacionadas a treinos.
+
+### Funcionalidades
+- Criar treino inicial
+- Solicitar geração de treino ao LLMFacade
+- Utilizar a Factory para instanciar treinos
+- Recuperar histórico de treinos
+- Coordenar adaptação de treinos
+
+### Interações
+- Usa `WorkoutFactory`
+- Usa `LLMFacade`
+- Usa `AdaptationService`
+- Usa `Repository`
+
+## Módulo: `AdaptationService`
+
+### Responsabilidade
+Definir como os treinos serão ajustados com base no feedback do usuário.
+
+### Funcionalidades
+- Selecionar estratégia de adaptação
+- Aplicar ajuste no treino
+
+### Padrão aplicado: Strategy
+A adaptação de treino é implementada utilizando o padrão Strategy, permitindo diferentes comportamentos conforme o feedback do usuário.
+
+#### Estratégias
+- `EasyAdaptationStrategy`
+- `MediumAdaptationStrategy`
+- `HardAdaptationStrategy`
+
+### Vantagem
+- Facilita extensão futura
+- Evita lógica condicional extensa (if/else)
+
+## Módulo: `LLMFacade`
+
+### Responsabilidade
+Centralizar toda a comunicação com o modelo de linguagem (Gemini), abstraindo sua complexidade.
+
+### Funcionalidades
+- Gerar treino personalizado
+- Interpretar input do usuário
+- Explicar treino
+- Realizar busca de contexto (RAG)
+
+### Padrão aplicado: Facade
+O LLMFacade encapsula:
+- chamadas à API do modelo
+- lógica de montagem de prompt
+- recuperação de dados (RAG)
+
+### Vantagem
+- Evita acoplamento direto com o modelo
+- Facilita troca futura de provedor
+
+## Módulo: `WorkoutFactory`
+
+### Responsabilidade
+Criar instâncias de treino de forma padronizada.
+
+### Funcionalidades
+- Construir estrutura inicial de treino
+- Garantir consistência dos objetos criados
+
+### Padrão aplicado: Factory
+A criação de objetos `Workout` é centralizada na factory.
+
+### Vantagem
+- Evita duplicação de lógica de criação
+- Facilita manutenção da estrutura de treino
+
+## Módulo: Repository
+
+### Responsabilidade
+Gerenciar persistência de dados no banco.
+
+### Funcionalidades
+- Salvar e recuperar usuários
+- Salvar e recuperar treinos
+- Salvar feedback
+- Consultar histórico
+
+### Observações
+- Abstrai o acesso ao banco de dados
+- Permite troca futura de banco sem impacto nos services
+
+## Módulo: Domain (Entidades)
+
+### Responsabilidade
+Representar os dados principais do sistema.
+
+### Entidades principais
+- `User`
+- `Workout`
+- `Exercise`
+- `Feedback`
+
+## Padrões de Projeto Utilizados
+
+### Strategy
+- Aplicado em: `AdaptationService`
+- Objetivo: variar o comportamento de adaptação de treino
+
+### Facade
+- Aplicado em: `LLMFacade`
+- Objetivo: simplificar integração com o modelo de linguagem e RAG
+
+### Factory
+- Aplicado em: `WorkoutFactory`
+- Objetivo: padronizar criação de treinos
 
 # Diagrama de implantação
 ![Diagrama de implantação](./Imagens/diagrama_implantacao.png "Diagrama de implantação")
@@ -39,7 +165,7 @@ A escolha das tecnologias foi feita considerando simplicidade de desenvolvimento
 - Linguagem Backend: `Python`  
 - Framework Backend: `FastAPI`  
 - Banco de Dados: `PostgreSQL`  
-- Frontend Mobile: 
+- Frontend Mobile: `React Native`
 - Integração com IA: `Gemini via API + abordagem RAG`  
 
 ## Python (Backend + IA)
@@ -77,8 +203,7 @@ O PostgreSQL será utilizado como banco de dados relacional.
 
 ## Frontend Mobile
 
-O frontend será desenvolvido com foco em dispositivos móveis
-
+O frontend será desenvolvido com foco em dispositivos móveis utilizando React Native
 
 - Melhor aderência ao uso do app no dia a dia
 - Experiência mais adequada para o usuário
