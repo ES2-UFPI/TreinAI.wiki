@@ -9,10 +9,10 @@ lorem ipsum dolor
 
 O diagrama é dividido em zonas de implantação, que são detalhadas a seguir.
 
-# Dispositivo do usuário
+## Dispositivo do usuário
 Essa seção guarda o app mobile (iOS/Android), que é o único ponto de entrada do usuário. Toda a interação — cadastro, entrada de dados pessoais, solicitação de treinos e visualização do histórico — parte daqui. A comunicação com o backend é feita via HTTPS/REST, garantindo segurança e compatibilidade com qualquer cliente móvel.
 
-# Servidor de aplicação
+## Servidor de aplicação
 É o coração do sistema. Contém três componentes internos.
 
 O **FastAPI** é a camada de API propriamente dita. Ele recebe as requisições do app, orquestra a lógica de negócio, aciona a geração de treinos e devolve as respostas. É o único nó diretamente exposto ao cliente.
@@ -21,10 +21,10 @@ O **RAG Engine** fica a cargo da inteligência contextual. Quando o usuário sol
 
 A parte de **Autenticação e lógica de negócio** centraliza as regras de validação, controle de acesso e regras de domínio (ex: limites de treino por plano, validação de dados do usuário).
 
-# Armazenamento
+## Armazenamento
 É dividido em dois nós. O **PostgreSQL** persiste todos os dados estruturados: perfis de usuário, treinos gerados, histórico de sessões e metadados. O **vector store** armazena os embeddings usados pelo RAG — vetores que representam semanticamente exercícios, instruções e conteúdos de referência, permitindo buscas por similaridade.
 
-# Serviços externos
+## Serviços externos
 São dependências de terceiros consumidas via API. O **Gemini API** é o LLM que efetivamente gera o texto dos treinos personalizados com base no contexto montado pelo RAG Engine. O **Push service** (FCM para Android / APNs para iOS) permite que o backend envie notificações ao usuário — lembretes de treino, por exemplo. O object storage guarda arquivos de mídia associados aos exercícios, como imagens ou vídeos demonstrativos.
 
 **Fluxo principal de requisição**
