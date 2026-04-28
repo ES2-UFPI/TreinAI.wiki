@@ -1,5 +1,91 @@
 # Visão geral
-lorem ipsum dolor
+A arquitetura do sistema segue uma organização top-down baseada em camadas, com separação clara de responsabilidades entre entrada, lógica de negócio, domínio e persistência. O objetivo principal é garantir baixo acoplamento, alta coesão e facilidade de evolução, especialmente considerando a integração com serviços de inteligência artificial.
+
+O sistema pode ser dividido nos seguintes sub-sistemas principais:
+
+### 1. Camada de Entrada (Controller)
+
+Responsável por receber as requisições do cliente (aplicação mobile) via API REST.
+Essa camada atua como ponto de entrada único do sistema, validando dados iniciais e delegando o processamento para os serviços apropriados.
+
+### 2. Camada de Serviços (Application / Service Layer)
+
+Contém a lógica de negócio da aplicação e coordena o fluxo principal do sistema.
+Os principais módulos dessa camada são:
+
+- WorkoutService: responsável pela orquestração dos treinos
+- AdaptationService: responsável pela adaptação dos treinos com base no feedback
+- LLMFacade: responsável pela comunicação com o modelo de linguagem
+
+Essa camada centraliza as regras do sistema e garante que mudanças na lógica não impactem diretamente outras partes da aplicação.
+
+### 3. Camada de Domínio (Domain Layer)
+
+Contém as entidades principais do sistema, como User, Workout, Exercise e Feedback.
+Essa camada representa o núcleo do negócio, sendo independente de frameworks ou tecnologias externas.
+
+### 4. Camada de Persistência (Repository Layer)
+
+Responsável pelo acesso e manipulação dos dados no banco.
+O módulo Repository abstrai completamente o acesso ao banco de dados, permitindo que mudanças na tecnologia de persistência não impactem as demais camadas.
+
+### Regras de Comunicação
+
+A comunicação entre os módulos segue regras bem definidas:
+
+- O Controller se comunica apenas com os Services
+- Os Services podem acessar:
+  - outros services (quando necessário)
+  - o Repository
+  - o Domain
+- O Domain não depende de nenhuma outra camada
+- O acesso ao banco é feito exclusivamente via Repository
+- A comunicação com serviços externos (LLM, notificações, storage) é feita de forma indireta, principalmente através do LLMFacade
+
+Essa abordagem segue o princípio de inversão de dependência, reduzindo o acoplamento entre componentes.
+
+### Padrão Arquitetural
+
+A arquitetura adotada é inspirada no padrão Camadas (Layered Architecture) com elementos de Clean Architecture, principalmente pela separação entre domínio, serviços e infraestrutura.
+
+Além disso, há uso explícito de padrões de projeto:
+
+- Facade: encapsula a complexidade da integração com o modelo de IA
+- Strategy: permite variar o comportamento de adaptação de treinos
+- Factory: centraliza a criação de objetos complexos
+
+Esses padrões ajudam a tornar o sistema mais modular, extensível e testável.
+
+### Integração com Sistemas Externos
+
+O sistema se comunica com serviços externos de forma desacoplada:
+
+- Modelo de linguagem (Gemini API) → via LLMFacade
+- Serviços de notificação (FCM/APNs) → para envio de alertas ao usuário
+- Armazenamento de mídia (Object Storage) → para conteúdo de exercícios
+- Vector Store (RAG) → para recuperação de contexto semântico
+
+A utilização do padrão Facade garante que mudanças nesses serviços tenham impacto mínimo no restante do sistema.
+
+### Uso de Bibliotecas e Frameworks
+
+O sistema utiliza tecnologias modernas para acelerar o desenvolvimento e garantir escalabilidade:
+
+FastAPI: construção da API REST
+React Native: desenvolvimento mobile
+PostgreSQL: persistência de dados estruturados
+Bibliotecas de IA (Python): suporte ao RAG e integração com LLM
+
+### Considerações Gerais
+
+A arquitetura foi projetada para:
+
+Suportar evolução futura (ex: troca de modelo de IA)
+Facilitar manutenção e testes
+Permitir escalabilidade dos componentes
+Isolar dependências externas
+
+O uso de separação em camadas aliado a padrões de projeto torna o sistema robusto e preparado para crescimento.
 
 # Detalhamento dos Módulos
 
