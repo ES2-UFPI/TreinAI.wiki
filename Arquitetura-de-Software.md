@@ -65,28 +65,6 @@ O sistema se comunica com serviços externos de forma desacoplada:
 - Armazenamento de mídia (Object Storage) → para conteúdo de exercícios
 - Vector Store (RAG) → para recuperação de contexto semântico
 
-A utilização do padrão Facade garante que mudanças nesses serviços tenham impacto mínimo no restante do sistema.
-
-### Uso de Bibliotecas e Frameworks
-
-O sistema utiliza tecnologias modernas para acelerar o desenvolvimento e garantir escalabilidade:
-
-FastAPI: construção da API REST
-React Native: desenvolvimento mobile
-PostgreSQL: persistência de dados estruturados
-Bibliotecas de IA (Python): suporte ao RAG e integração com LLM
-
-### Considerações Gerais
-
-A arquitetura foi projetada para:
-
-Suportar evolução futura (ex: troca de modelo de IA)
-Facilitar manutenção e testes
-Permitir escalabilidade dos componentes
-Isolar dependências externas
-
-O uso de separação em camadas aliado a padrões de projeto torna o sistema robusto e preparado para crescimento.
-
 # Detalhamento dos Módulos
 
 ## Módulo: Controller (Camada de Entrada)
@@ -231,7 +209,7 @@ O **FastAPI** é a camada de API propriamente dita. Ele recebe as requisições 
 
 O **RAG Engine** fica a cargo da inteligência contextual. Quando o usuário solicita um treino, esse módulo recupera documentos relevantes do vector store (exercícios, referências de biomecânica, histórico do próprio usuário) e os injeta no prompt enviado ao Gemini, enriquecendo a geração com contexto específico.
 
-A parte de **Autenticação e lógica de negócio** centraliza as regras de validação, controle de acesso e regras de domínio (ex: limites de treino por plano, validação de dados do usuário).
+A parte de **Autenticação e lógica de negócio** centraliza as regras de validação, controle de acesso e regras de domínio (ex: validação de dados do usuário).
 
 ## Armazenamento
 É dividido em dois nós. O **PostgreSQL** persiste todos os dados estruturados: perfis de usuário, treinos gerados, histórico de sessões e metadados. O **vector store** armazena os embeddings usados pelo RAG — vetores que representam semanticamente exercícios, instruções e conteúdos de referência, permitindo buscas por similaridade.
