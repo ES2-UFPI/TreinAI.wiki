@@ -30,6 +30,6 @@ Documentação oficial do PostgreSQL, incluindo instalação, comandos SQL, mode
 Link: https://www.postgresql.org/docs/
 
 ### SQLModel
-Combina SQLAlchemy e Pydantic em uma interface simples e moderna. Permite definir modelos de dados que servem simultaneamente para validação, serialização e mapeamento para tabelas do banco de dados, facilitando a integração entre FastAPI e PostgreSQL.
+Permite definir modelos de dados que servem simultaneamente para validação, serialização e mapeamento para tabelas do banco de dados, facilitando a integração entre FastAPI e PostgreSQL.
 
 Link: https://sqlmodel.tiangolo.com/
