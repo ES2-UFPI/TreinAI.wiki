@@ -42,6 +42,7 @@ Este tutorial tem como objetivo apresentar os conceitos fundamentais e um exempl
 
 ### Links 
 - [Tutorial em video]()
+> Como o foco do vídeo é o tutorial sobre RAG, foi preferido utilizar algo mais básico para a busca vetorial, senão seria preciso mostrar instalação, configuração e outras coisas da extensão do Postgres que fugiria do escopo.
 - [Documentação Gemini sobre Embeddings](https://ai.google.dev/gemini-api/docs/embeddings?hl=pt_br)
 - [pgvector - extensão de busca vetorial no Postgres](https://github.com/pgvector/pgvector)
 
@@ -101,3 +102,122 @@ Pergunta do Usuário
                 │
                 ▼
             Resposta Final
+
+```
+
+
+# Tutorial Básico de React Native
+
+## Objetivo
+
+Este tutorial tem como objetivo apresentar os conceitos fundamentais do **React Native** e demonstrar um exemplo prático de aplicação mobile que consome dados de uma API e utiliza navegação entre telas.
+
+O exemplo base consiste em um aplicativo com duas abas:
+
+1. **Posts** – Realiza uma requisição HTTP para uma API pública e exibe uma lista de posts.
+2. **Profile** – Exibe informações estáticas de perfil.
+
+Com esse exemplo, é possível compreender os principais conceitos necessários para iniciar o desenvolvimento de aplicações mobile com React Native.
+
+### Links
+
+- [Documentação Oficial do React Native](https://reactnative.dev/docs/getting-started)
+- [Expo Documentation](https://docs.expo.dev/)
+- [React Hooks - useState](https://react.dev/reference/react/useState)
+- [React Hooks - useEffect](https://react.dev/reference/react/useEffect)
+
+
+## 1. O que é React Native?
+
+**React Native** é um framework desenvolvido pelo [Meta](https://about.meta.com?utm_source=chatgpt.com) que permite criar aplicações mobile para Android e iOS utilizando **JavaScript ou TypeScript** e a biblioteca [React](https://react.dev?utm_source=chatgpt.com).
+
+Diferentemente de aplicações web, os componentes do React Native (`View`, `Text`, `FlatList`, etc.) são convertidos em componentes nativos do sistema operacional, proporcionando uma experiência próxima à de aplicativos desenvolvidos com tecnologias nativas.
+
+
+## 2. Principais Conceitos
+
+### Componentes
+
+Aplicações React Native são compostas por funções que retornam elementos de interface.
+
+Exemplo:
+
+```tsx
+function Welcome() {
+  return <Text>Olá, mundo!</Text>;
+}
+```
+
+### Estado (useState)
+
+Permite armazenar dados que podem mudar ao longo da execução da aplicação.
+
+Exemplo:
+
+`const [count, setCount] = useState(0);`
+
+Sempre que setCount é chamado, o componente é renderizado novamente com o novo valor.
+
+### Efeitos (useEffect)
+
+Executa código em momentos específicos do ciclo de vida do componente, como ao carregar a tela.
+
+Exemplo:
+
+```tsx
+useEffect(() => {
+  loadData();
+}, []);
+```
+
+O array vazio ([]) indica que o efeito será executado apenas uma vez, quando o componente for montado.
+
+### Requisições HTTP (fetch)
+
+Utilizadas para obter ou enviar dados para um servidor.
+
+Exemplo:
+
+```tsx
+fetch('https://jsonplaceholder.typicode.com/posts')
+  .then(response => response.json())
+  .then(data => console.log(data));
+```
+
+### Navegação por Abas
+
+A biblioteca React Navigation permite criar múltiplas telas e alternar entre elas.
+
+No exemplo utilizado, é criado um menu inferior com duas abas:
+
+- Posts
+- Profile
+
+### Listas (FlatList)
+
+Componente otimizado para renderizar grandes quantidades de dados.
+
+Exemplo:
+
+```tsx
+<FlatList
+  data={posts}
+  keyExtractor={item => item.id.toString()}
+  renderItem={({ item }) => <PostCard post={item} />}
+/>
+```
+
+### Estilização (StyleSheet)
+
+Os estilos são definidos em objetos JavaScript semelhantes ao CSS.
+
+Exemplo:
+
+```tsx
+const styles = StyleSheet.create({
+  card: {
+    padding: 14,
+    borderRadius: 10,
+  },
+});
+```
