@@ -2,6 +2,7 @@
 
 ## Tutoriais em Video
 - [Tutorial Básico de RAG](https://drive.google.com/file/d/1JYMsaGLMKBOiRALe_1zi3ayHdjFAe4EC/view?usp=sharing)
+- [Tutorial Básico de React Native](https://drive.google.com/file/d/1G68PtDXVRCmXPR8LKDd-aId-WB6N3uUx/view?usp=sharing)
 
 ## Backend e API
 
@@ -124,6 +125,7 @@ Com esse exemplo, é possível compreender os principais conceitos necessários 
 
 ### Links
 
+- [Tutorial em Video](https://drive.google.com/file/d/1G68PtDXVRCmXPR8LKDd-aId-WB6N3uUx/view?usp=sharing)
 - [Documentação Oficial do React Native](https://reactnative.dev/docs/getting-started)
 - [Expo Documentation](https://docs.expo.dev/)
 - [React Hooks - useState](https://react.dev/reference/react/useState)
