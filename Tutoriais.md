@@ -37,37 +37,86 @@ Link: https://www.postgresql.org/docs/
 
 O PostgreSQL é um banco de dados objeto-relacional de código aberto, que combina robustez e perfomance com várias funcionalidades para armazenar e escalar os mais diversos fluxos de trabalho.
 
-## 1. Instalando o PostGRE / Conexão Inicial
-**Ubuntu / Debian:**
+# 1. Instalando o PostgreSQL / Conexão Inicial
+
+## Ubuntu / Debian
+
 ```bash
 sudo apt update
 sudo apt install postgresql postgresql-contrib
+```
 
-**Windows:**
--> Faça o download em: https://www.postgresql.org/download/windows/
--> Execute o instalador e siga as etapas
--> Pode-se utilizar o pgAdmin ou o 'psql' (no terminal).
+## Windows
+
+1. Faça o download em:
+   - https://www.postgresql.org/download/windows/
+
+2. Execute o instalador e siga as etapas.
+
+3. Você pode utilizar:
+   - **pgAdmin 4** (interface gráfica)
+   - `psql` (terminal)
+
+---
+
+# Conectando ao PostgreSQL pelo pgAdmin
 
 Após a instalação:
+
 1. Abra o **pgAdmin 4**.
-2. No menu lateral esquerdo, clique com o botão direito em **Servers** > **Register** > **Server...**
-3. Na aba **General**, dê um nome para a conexão (Ex: *Banco Local*).
+2. No menu lateral esquerdo, clique com o botão direito em:
+
+   **Servers → Register → Server...**
+
+3. Na aba **General**, dê um nome para a conexão.
+   - Exemplo: `Banco Local`
+
 4. Na aba **Connection**, preencha:
-   * **Host name/address:** `localhost` (ou o IP do seu Docker/Servidor)
-   * **Port:** `5432`
-   * **Username:** `postgres`
-   * **Password:** (a senha que você definiu na instalação)
-5. Clique em **Save**. Seu servidor aparecerá no menu esquerdo!
 
-## 2. Criando o Banco e a Tabela
-### Criando o Banco de Dados (Via Interface)
-1. Expanda o seu servidor no menu esquerdo.
-2. Clique com o botão direito em **Databases** > **Create** > **Database...**
-3. No campo **Database**, digite `projeto_db` e clique em **Save**.
+| Campo | Valor |
+|---|---|
+| **Host name/address** | `localhost` |
+| **Port** | `5432` |
+| **Username** | `postgres` |
+| **Password** | senha definida na instalação |
 
-1. No menu esquerdo, clique sobre o banco recém-criado (`projeto_db`) para selecioná-lo.
-2. Na barra superior do pgAdmin, clique no ícone **Query Tool** (Ferramenta de Consulta) - *o ícone parece um banco de dados com uma lupa ou raio*.
-3. Cole o código abaixo na área de texto:
+> Você também pode usar o IP do Docker ou servidor remoto.
+
+5. Clique em **Save**.
+
+Seu servidor aparecerá no menu lateral esquerdo.
+
+---
+
+# 2. Criando o Banco e a Tabela
+
+## Criando o Banco de Dados (Interface)
+
+1. Expanda o servidor no menu esquerdo.
+2. Clique com o botão direito em:
+
+   **Databases → Create → Database...**
+
+3. No campo **Database**, digite:
+
+```text
+projeto_db
+```
+
+4. Clique em **Save**.
+
+---
+
+## Abrindo a Query Tool
+
+1. Clique no banco recém-criado (`projeto_db`).
+2. Na barra superior do pgAdmin, clique em:
+
+   **Query Tool**
+
+> O ícone geralmente parece um banco de dados com uma lupa ou raio.
+
+3. Cole o código abaixo:
 
 ```sql
 CREATE TABLE usuarios (
@@ -78,47 +127,106 @@ CREATE TABLE usuarios (
     ativo BOOLEAN DEFAULT TRUE,
     data_criacao TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
-* Clique no botão **(Execute/Refresh)** no menu superior ou F5. Aparecerá a mensagem "Query returned successfully".
+```
 
-## 3. Inserindo Dados
-Abra a Query Tool e execute:
+4. Pressione **F5** ou clique em **Execute/Refresh**.
+
+Você verá a mensagem:
+
+```text
+Query returned successfully
+```
+
+---
+
+# 3. Inserindo Dados
+
+Abra a **Query Tool** e execute:
+
 ```sql
 INSERT INTO usuarios (nome, email, cargo, ativo) VALUES 
 ('Ana Silva', 'ana.silva@email.com', 'Desenvolvedora', true),
 ('Carlos Souza', 'carlos@email.com', 'Analista', true),
 ('Mariana Lima', 'mariana@email.com', 'Designer', false);
+```
 
-* Execute novamente.
+Depois, pressione **F5** para executar.
 
-## 4. Consultando Dados
-Para buscar informações e testar filtros, usamos a Query Tool.
--> **Ver todos os registros:**
+---
+
+# 4. Consultando Dados
+
+Para buscar informações e testar filtros, utilize a **Query Tool**.
+
+## Ver todos os registros
+
+```sql
 SELECT * FROM usuarios;
+```
 
--> **Busca por texto parcial:**
-SELECT * FROM usuarios WHERE cargo ILIKE '%desenvolvedor%';
+## Busca por texto parcial
 
--> **Filtro com múltiplos critérios:**
-SELECT nome, email FROM usuarios WHERE ativo = true;
+```sql
+SELECT * 
+FROM usuarios 
+WHERE cargo ILIKE '%desenvolvedor%';
+```
 
-## 5. Atualizando Dados
-Opção Visual:
-Abra o View/Edit Data, dê um duplo clique na célula que deseja alterar (ex: o cargo da Ana), mude o texto, aperte Enter e depois clique no Disquete (Save Data Changes) no menu superior da grade.
+## Filtro com múltiplos critérios
 
-Via Query Tool:
-UPDATE usuarios 
-SET cargo = 'Arquiteta de Software' 
+```sql
+SELECT nome, email 
+FROM usuarios 
+WHERE ativo = true;
+```
+
+---
+
+# 5. Atualizando Dados
+
+## Opção Visual
+
+1. Abra **View/Edit Data**.
+2. Dê um duplo clique na célula que deseja alterar.
+3. Modifique o valor.
+4. Pressione **Enter**.
+5. Clique em **Save Data Changes** (ícone de disquete).
+
+---
+
+## Via Query Tool
+
+```sql
+UPDATE usuarios
+SET cargo = 'Arquiteta de Software'
 WHERE email = 'ana.silva@email.com';
+```
 
-## 6. Deletando Dados
-Opção Visual:
-No View/Edit Data, clique no número da linha (à esquerda) para selecionar a linha inteira, depois clique no ícone de Lixeira (Delete) no menu da grade e, em seguida, no Disquete para confirmar.
+---
 
-Via Query Tool:
-DELETE FROM usuarios 
+# 6. Deletando Dados
+
+## Opção Visual
+
+1. Abra **View/Edit Data**.
+2. Clique no número da linha para selecioná-la.
+3. Clique no ícone de **Lixeira**.
+4. Clique no **Disquete** para confirmar.
+
+---
+
+## Via Query Tool
+
+```sql
+DELETE FROM usuarios
 WHERE id = 2;
+```
 
-Atalho rápido: Pressione F5 na Query Tool para executar seu código SQL instantaneamente.
+---
+
+# Dica Rápida
+
+> Pressione **F5** na Query Tool para executar comandos SQL rapidamente.
 
 ## Link do YouTube
 [Vídeo no YouTube — Tutorial](https://youtu.be/pLCMchGYfNk)
