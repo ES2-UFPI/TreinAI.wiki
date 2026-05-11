@@ -41,8 +41,10 @@ Link: https://sqlmodel.tiangolo.com/
 Este tutorial tem como objetivo apresentar os conceitos fundamentais e um exemplo prático de **RAG (Retrieval-Augmented Generation)**, para que compreendam como funciona uma aplicação capaz de responder perguntas com base em documentos próprios.
 
 ### Links 
+- [Tutorial em video]()
 - [Documentação Gemini sobre Embeddings](https://ai.google.dev/gemini-api/docs/embeddings?hl=pt_br)
 - [pgvector - extensão de busca vetorial no Postgres](https://github.com/pgvector/pgvector)
+
 
 # 1. O que é RAG?
 
