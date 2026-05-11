@@ -1,5 +1,8 @@
 # Links Úteis
 
+## Tutoriais em Video
+- [Tutorial Básico de RAG](https://drive.google.com/file/d/1JYMsaGLMKBOiRALe_1zi3ayHdjFAe4EC/view?usp=sharing)
+
 ## Backend e API
 
 ### FastAPI Quickstart
@@ -41,7 +44,7 @@ Link: https://sqlmodel.tiangolo.com/
 Este tutorial tem como objetivo apresentar os conceitos fundamentais e um exemplo prático de **RAG (Retrieval-Augmented Generation)**, para que compreendam como funciona uma aplicação capaz de responder perguntas com base em documentos próprios.
 
 ### Links 
-- [Tutorial em video]()
+- [Tutorial em video](https://drive.google.com/file/d/1JYMsaGLMKBOiRALe_1zi3ayHdjFAe4EC/view?usp=sharing)
 > Como o foco do vídeo é o tutorial sobre RAG, foi preferido utilizar algo mais básico para a busca vetorial, senão seria preciso mostrar instalação, configuração e outras coisas da extensão do Postgres que fugiria do escopo.
 - [Documentação Gemini sobre Embeddings](https://ai.google.dev/gemini-api/docs/embeddings?hl=pt_br)
 - [pgvector - extensão de busca vetorial no Postgres](https://github.com/pgvector/pgvector)
