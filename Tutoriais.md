@@ -11,6 +11,63 @@ Guia oficial de introdução ao FastAPI, ponto de partida para compreender rapid
 
 Link: https://fastapi.tiangolo.com/tutorial/first-steps/
 
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><p></p><hr><h1> Guia Prático: Desenvolvendo uma API Básica com FastAPI</h1><p>Neste guia, você aprenderá como montar uma API simples utilizando o framework FastAPI. O passo a passo inclui a configuração do ambiente, instalação das dependências e criação de rotas utilizando os principais métodos HTTP (GET, POST, PUT e DELETE).<p>
+  Link para tutorial:
+  <a href="https://drive.google.com/drive/folders/1DWAfDWFzQL5Qsj9WqzAdRHNpCpirDQyB?usp=sharing" target="_blank">
+    Tutorial FastAPI
+  </a>
+</p> </p><h2> Requisitos Necessários</h2><p>Antes de iniciar o projeto, certifique-se de possuir:</p><ul><li><p>Python instalado (preferencialmente versão 3.10 ou superior)</p></li><li><p>Visual Studio Code</p></li><li><p>Extensão Python configurada no VSCode</p></li></ul><p>Para conferir se o Python está instalado corretamente, execute no terminal:</p><pre><code class="language-bash">python --version
+</code></pre><hr><h1> Etapa 1: Criando a Estrutura do Projeto</h1><p>Abra o terminal e execute os seguintes comandos para criar a pasta do projeto:</p><pre><code class="language-bash">mkdir testApi
+cd testApi
+</code></pre><p>Depois, crie o arquivo principal da aplicação:</p><pre><code class="language-bash">touch main.py
+</code></pre><hr><h1> Etapa 2: Instalando as Dependências</h1><p>Agora instale o FastAPI juntamente com o Uvicorn, responsável por executar o servidor ASGI:</p><pre><code class="language-bash">pip install fastapi[all]
+</code></pre><hr><h1> Etapa 3: Desenvolvendo a API</h1><p>No arquivo <code inline="">main.py</code>, adicione o código abaixo:</p><pre><code class="language-python">from fastapi import FastAPI
+
+app = FastAPI()
+
+@app.get("/")
+
+async def root():
+    return {"message": "Hello World"}
+
+class Item(BaseModel):
+    name: str
+    price: float
+
+db = {}
+
+@app.post("/items/{item_id}")
+def salvar_item(item_id: int, item: Item):
+    db[item_id] = item.dict()
+    return {"message": "Item salvo com sucesso!"}
+
+@app.get("/item")
+def listar_itens():
+    return db
+
+@app.delete("/items/{item_id}")
+def deletar_item(item_id: int):
+    if item_id in db:
+        del db[item_id]
+        return {"message": "Item deletado com sucesso!"}
+    else:
+        return {"message": "Item não encontrado!"}
+</code></pre><hr><h1> Métodos HTTP Utilizados na API</h1><p>A arquitetura REST utiliza métodos HTTP para representar diferentes operações dentro da aplicação. Veja como cada rota foi implementada:</p>
+Método HTTP | Endpoint | Operação | Finalidade
+-- | -- | -- | --
+GET | / | Read | Exibe uma mensagem inicial
+GET | /item/ | Read | Mostra os itens
+POST | /items/{item_id} | Create | Cria um item
+DELETE | /items/{item_id} | Delete | Remove um item
+
+<p>Essas rotas representam as operações básicas de CRUD (Create, Read, Update e Delete) seguindo os princípios REST.</p><hr><h1> Etapa 4: Inicializando o Servidor</h1><p>Para executar a aplicação, utilize o comando abaixo no terminal:</p><pre><code class="language-bash">fastapi dev main.py
+
+</code></pre><h3>Explicando o comando:</h3><ul><li><p><code inline="">main</code>: corresponde ao nome do arquivo <code inline="">main.py</code></p></li><li><p><code inline="">app</code>: representa a instância da aplicação FastAPI</p></li></ul><p>Após executar o comando, abra no navegador o endereço exibido no terminal para acessar sua API.</p><hr></body></html><!--EndFragment-->
+</body>
+</html>
+
 ## Frontend Mobile
 
 ### React Native Documentation
