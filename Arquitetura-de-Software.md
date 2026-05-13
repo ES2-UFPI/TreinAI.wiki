@@ -195,7 +195,7 @@ Representar os dados principais do sistema.
 - Objetivo: padronizar criação de treinos
 
 # Diagrama de implantação
-![Diagrama de implantação](./Imagens/Deployment_diagram004.png "Diagrama de implantação")
+![Diagrama de implantação](./Imagens/Deployment_diagram004.jpg "Diagrama de implantação")
 
 O diagrama é dividido em zonas de implantação, que são detalhadas a seguir.
 
