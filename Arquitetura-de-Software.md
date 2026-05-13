@@ -195,30 +195,49 @@ Representar os dados principais do sistema.
 - Objetivo: padronizar criação de treinos
 
 # Diagrama de implantação
-![Diagrama de implantação](./Imagens/diagrama_implantacao.png "Diagrama de implantação")
+![Diagrama de implantação](./Imagens/Deployment_diagram004.png "Diagrama de implantação")
 
 O diagrama é dividido em zonas de implantação, que são detalhadas a seguir.
 
 ## Dispositivo do usuário
 Essa seção guarda o app mobile (iOS/Android), que é o único ponto de entrada do usuário. Toda a interação — cadastro, entrada de dados pessoais, solicitação de treinos e visualização do histórico — parte daqui. A comunicação com o backend é feita via HTTPS/REST, garantindo segurança e compatibilidade com qualquer cliente móvel.
 
-## Servidor de aplicação
-É o coração do sistema. Contém três componentes internos.
+## Camada de Entrada - Controller
+O **FastAPI (Backend Python)** é a porta de entrada do servidor. Ele recebe as requisições do app, distribui o processamento para a camada de serviços e devolve as respostas ao cliente. É o único nó da arquitetura diretamente exposto ao app. Também é responsável por acionar o **Gemini API** (via HTTPS/REST) quando a geração de conteúdo pelo LLM se faz necessária.
 
-O **FastAPI** é a camada de API propriamente dita. Ele recebe as requisições do app, orquestra a lógica de negócio, aciona a geração de treinos e devolve as respostas. É o único nó diretamente exposto ao cliente.
+## Camada de Serviços - Service Layer
+É o núcleo da lógica de negócio. Contém cinco componentes internos:
+- **RAG Engine** — responsável pela inteligência contextual. Quando o usuário solicita um treino, esse módulo recupera documentos relevantes do Vector Store (exercícios, referências biomecânicas, histórico do usuário) e os injeta no prompt enviado ao Gemini, enriquecendo a geração com contexto específico.
+- **WorkoutService** — orquestra a criação e o gerenciamento dos treinos, coordenando os demais serviços para montar o plano personalizado.
+- **LLMFacade** — atua como intermediário entre os serviços internos e o modelo de linguagem. Encapsula a comunicação com o Gemini API, abstraindo detalhes de protocolo e formatação de prompts.
+- **AdaptationService** — aplica adaptações aos treinos com base no progresso, feedback e limitações do usuário, tornando o plano dinâmico ao longo do tempo.
+- **Autenticação** — centraliza as regras de validação, controle de acesso e integridade dos dados (ex.: verificação de credenciais, validação de perfil). Também é responsável por autorizar o acesso ao **Object Storage**, onde ficam os arquivos de mídia dos exercícios.
 
-O **RAG Engine** fica a cargo da inteligência contextual. Quando o usuário solicita um treino, esse módulo recupera documentos relevantes do vector store (exercícios, referências de biomecânica, histórico do próprio usuário) e os injeta no prompt enviado ao Gemini, enriquecendo a geração com contexto específico.
+## Camada de Domínio - Domain Layer
+Define as entidades centrais do sistema — os objetos de negócio que transitam entre todas as camadas:
+- **User** — representa o perfil e os dados do usuário.
+- **Workout** — encapsula a estrutura de um treino gerado.
+- **Exercise** — descreve um exercício individual, com suas propriedades e metadados.
+- **Feedback** — registra as avaliações e respostas do usuário sobre os treinos realizados.
 
-A parte de **Autenticação e lógica de negócio** centraliza as regras de validação, controle de acesso e regras de domínio (ex: validação de dados do usuário).
-
-## Armazenamento
-É dividido em dois nós. O **PostgreSQL** persiste todos os dados estruturados: perfis de usuário, treinos gerados, histórico de sessões e metadados. O **vector store** armazena os embeddings usados pelo RAG — vetores que representam semanticamente exercícios, instruções e conteúdos de referência, permitindo buscas por similaridade.
+## Camada de Persistência - Repository Layer
+O Repository atua como camada de abstração de acesso aos dados, isolando a lógica de negócio dos detalhes de armazenamento. A partir dele, dois mecanismos de persistência são acionados:
+- **PostgreSQL** (via SQL/ORM) — persiste todos os dados estruturados: perfis de usuário, treinos gerados, histórico de sessões e metadados.
+- **Vector Store** (via query vetorial) — armazena os embeddings usados pelo RAG Engine — vetores que representam semanticamente exercícios, instruções e conteúdos de referência, viabilizando buscas por similaridade.
 
 ## Serviços externos
-São dependências de terceiros consumidas via API. O **Gemini API** é o LLM que efetivamente gera o texto dos treinos personalizados com base no contexto montado pelo RAG Engine. O **Push service** (FCM para Android / APNs para iOS) permite que o backend envie notificações ao usuário — lembretes de treino, por exemplo. O object storage guarda arquivos de mídia associados aos exercícios, como imagens ou vídeos demonstrativos.
+São dependências de terceiros consumidas via API. O **Gemini API** é o LLM que efetivamente gera o texto dos treinos personalizados com base no contexto montado pelo RAG Engine. O **Push service** (FCM para Android / APNs para iOS) permite que o backend envie notificações ao usuário — lembretes de treino, por exemplo. O **Object Storage** armazena arquivos de mídia associados aos exercícios, como imagens ou vídeos demonstrativos, acessados mediante autorização pelo serviço de Autenticação.
 
 **Fluxo principal de requisição**
-Usuário solicita um treino → o FastAPI recebe a requisição → aciona o RAG Engine, que busca contexto no vector store → monta o prompt enriquecido e chama o Gemini API → o resultado é processado, persistido no PostgreSQL e retornado ao app.
+Usuário solicita um treino:
+1. App Mobile envia a requisição via HTTPS/REST ao FastAPI.
+2. FastAPI aciona o WorkoutService, que coordena os demais serviços.
+3. O RAG Engine busca exercícios e histórico do usuário por similaridade semântica no Vector Store e repassa ao LLMFacade, que chama o Gemini API para gerar o treino.
+4. O AdaptationService ajusta o treino ao perfil do usuário.
+5. O resultado é persistido no PostgreSQL via Repository.
+6. O FastAPI consolida a resposta e devolve ao app; o usuário visualiza o treino.
+
+Além disso, o **Push Service** pode disparar notificações e o **Object Storage** fornece as mídias dos exercícios.
 
 # Definição Tecnológica
 
