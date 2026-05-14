@@ -3,6 +3,15 @@ A arquitetura do sistema segue uma organização top-down baseada em camadas, co
 
 O sistema pode ser dividido nos seguintes sub-sistemas principais:
 
+<p align="center">
+  <img 
+    width="300" 
+    height="500" 
+    alt="ImagemOficial" 
+    src="https://github.com/user-attachments/assets/b8e0d804-6bf7-456e-8fb1-f97e9199a3e5" 
+  />
+</p>
+
 ### 1. Camada de Entrada (Controller)
 
 Responsável por receber as requisições do cliente (aplicação mobile) via API REST.
