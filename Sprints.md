@@ -32,3 +32,8 @@
 ||Criar componente de tour de funcionalidades do app                |  [#38](https://github.com/ES2-UFPI/TreinAI/issues/38)      |   5    | Alan Nunes      |   [ ]     |
 ||Criar filtro de exercícios por modalidade no banco               |  [#39](https://github.com/ES2-UFPI/TreinAI/issues/39)      |   2    | Alan Nunes      |   [ ]     |
 ||Ajustar serviço de geração de treinos considerando a modalidade                |  [#40](https://github.com/ES2-UFPI/TreinAI/issues/40)      |   5    | Alan Nunes      |   [ ]     |
+||Criar tabela de usuário no banco | [#31](https://github.com/ES2-UFPI/TreinAI/issues/31) | 2 | Thalysson | [ ] |
+||Criar endpoint de cadastro | [#32](https://github.com/ES2-UFPI/TreinAI/issues/32) | 3 | Thalysson | [ ] |
+||Criar endpoint de login | [#33](https://github.com/ES2-UFPI/TreinAI/issues/33) | 5 | Thalysson | [ ] |
+||Criar tela de cadastro  | [#34](https://github.com/ES2-UFPI/TreinAI/issues/34) | 3 | Thalysson | [ ] |
+||Criar formulário de perfil físico | [#35](https://github.com/ES2-UFPI/TreinAI/issues/35) | 3 | Thalysson | [ ] |
