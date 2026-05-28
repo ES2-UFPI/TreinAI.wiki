@@ -4,10 +4,10 @@
 
 | Descrição       | Valor                                               |
 | --------------- | --------------------------------------------------- |
-| Data de Início  | XX/XX/XXXX                                          |
+| Data de Início  | 28/05/2026                                          |
 | Data de Término | XX/XX/XXXX                                          |
 | Total de Pontos | XX                                                  |
-| Duração         | XX dias                                             |
+| Duração         | 14 dias                                             |
 | Líder           | [Artur Sousa](https://github.com/focarica) |
 
 ## Funções
