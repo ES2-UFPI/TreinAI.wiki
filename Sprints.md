@@ -6,7 +6,7 @@
 | --------------- | --------------------------------------------------- |
 | Data de Início  | 28/05/2026                                          |
 | Data de Término | 04/06/2026                                          |
-| Total de Pontos | XX                                                  |
+| Total de Pontos | 94                                                  |
 | Duração         | 14 dias                                             |
 | Líder           | [Artur Sousa](https://github.com/focarica) |
 
