@@ -23,19 +23,19 @@
 |História de Usuário|Atividade                                           | Issue | Pontos | Responsável   | Finalizada |
 |-| --------------------------------------------------- | ------ | ------ | ------------- | ---------- |
 |[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Modelar entidades                |  [#22](https://github.com/ES2-UFPI/TreinAI/issues/22)      |   1    | Artur Sousa      |   [ ]     |
-|[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Implementar integração com Gemini |  [#24](https://github.com/ES2-UFPI/TreinAI/issues/24)      |   3    |   Artur Sousa   |   [ ]     |
-|[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Implementar recuperação de contexto para geração de treino |  [#25](https://github.com/ES2-UFPI/TreinAI/issues/25)   |  21     |     Artur Sousa   |   [ ]     |
-|[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Popular base inicial de exercícios |   [#27](https://github.com/ES2-UFPI/TreinAI/issues/27)  |   34    |   Artur Sousa  |   [ ]     |
-|[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Criar tabela de treinos     | [#36](https://github.com/ES2-UFPI/TreinAI/issues/36)    |   3    |    Artur Sousa             |   [ ]     |
-|[Dicas e Recursos](https://github.com/ES2-UFPI/TreinAI/issues/14)|Criar endpoint GET /tips                |  [#37](https://github.com/ES2-UFPI/TreinAI/issues/37)      |   3    | Alan Nunes      |   [ ]     
-|[Dicas e Recursos](https://github.com/ES2-UFPI/TreinAI/issues/14)|Criar componente de tour de funcionalidades do app                |  [#38](https://github.com/ES2-UFPI/TreinAI/issues/38)      |   5    | Alan Nunes      |   [ ]     |
-|[Treino sem equipamentos](https://github.com/ES2-UFPI/TreinAI/issues/10)|Criar filtro de exercícios por modalidade no banco               |  [#39](https://github.com/ES2-UFPI/TreinAI/issues/39)      |   2    | Alan Nunes      |   [ ]     |
+|[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Implementar integração com Gemini |  [#24](https://github.com/ES2-UFPI/TreinAI/issues/24)      |   3    |   Artur Sousa   |   [X]     |
+|[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Implementar recuperação de contexto para geração de treino |  [#25](https://github.com/ES2-UFPI/TreinAI/issues/25)   |  21     |     Artur Sousa   |   [X]     |
+|[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Popular base inicial de exercícios |   [#27](https://github.com/ES2-UFPI/TreinAI/issues/27)  |   34    |   Artur Sousa  |   [X]     |
+|[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Criar tabela de treinos     | [#36](https://github.com/ES2-UFPI/TreinAI/issues/36)    |   3    |    Artur Sousa             |   [X]     |
+|[Dicas e Recursos](https://github.com/ES2-UFPI/TreinAI/issues/14)|Criar endpoint GET /tips                |  [#37](https://github.com/ES2-UFPI/TreinAI/issues/37)      |   3    | Alan Nunes      |   [X]     
+|[Dicas e Recursos](https://github.com/ES2-UFPI/TreinAI/issues/14)|Criar componente de tour de funcionalidades do app                |  [#38](https://github.com/ES2-UFPI/TreinAI/issues/38)      |   5    | Alan Nunes      |   [X]     |
+|[Treino sem equipamentos](https://github.com/ES2-UFPI/TreinAI/issues/10)|Criar filtro de exercícios por modalidade no banco               |  [#39](https://github.com/ES2-UFPI/TreinAI/issues/39)      |   2    | Alan Nunes      |   [X]     |
 |[Treino sem equipamentos](https://github.com/ES2-UFPI/TreinAI/issues/10)|Ajustar serviço de geração de treinos considerando a modalidade                |  [#40](https://github.com/ES2-UFPI/TreinAI/issues/40)      |   5    | Alan Nunes      |   [ ]     |
-|[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Criar tabela de usuário no banco | [#31](https://github.com/ES2-UFPI/TreinAI/issues/31) | 2 | Thalysson | [ ] |
-|[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Criar endpoint de cadastro | [#32](https://github.com/ES2-UFPI/TreinAI/issues/32) | 3 | Thalysson | [ ] |
-|[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Criar endpoint de login | [#33](https://github.com/ES2-UFPI/TreinAI/issues/33) | 5 | Thalysson | [ ] |
-|[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Criar tela de cadastro  | [#34](https://github.com/ES2-UFPI/TreinAI/issues/34) | 3 | Thalysson | [ ] |
-|[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Criar formulário de perfil físico | [#35](https://github.com/ES2-UFPI/TreinAI/issues/35) | 3 | Thalysson | [ ] |
+|[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Criar tabela de usuário no banco | [#31](https://github.com/ES2-UFPI/TreinAI/issues/31) | 2 | Thalysson | [X] |
+|[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Criar endpoint de cadastro | [#32](https://github.com/ES2-UFPI/TreinAI/issues/32) | 3 | Thalysson | [X] |
+|[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Criar endpoint de login | [#33](https://github.com/ES2-UFPI/TreinAI/issues/33) | 5 | Thalysson | [X] |
+|[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Criar tela de cadastro  | [#34](https://github.com/ES2-UFPI/TreinAI/issues/34) | 3 | Thalysson | [X] |
+|[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Criar formulário de perfil físico | [#35](https://github.com/ES2-UFPI/TreinAI/issues/35) | 3 | Thalysson | [X] |
 
 ## Avaliação do Desempenho
 |Membro| Desempenho| Avaliação|
