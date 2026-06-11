@@ -41,5 +41,5 @@
 |Membro| Desempenho| Avaliação|
 |-|-|-|
 [Alan Nunes](https://github.com/alannunes73)|Indivíduo desenvolveu com êxito todas as funções atribuídas, focadas no onboarding do usuário, com criação de tela protótipo e filtros no banco de dados|1,0|
-|[Artur Sousa](https://github.com/focarica)|Indivíduo desenvolveu com êxito todas as funções atribuídas, estruturou o projeto inicial, e focou na parte de IA, busca vetorial, para gerar treinos personalizados|1.0|
-|[Thalysson Melo](https://github.com/thalyssonmelo)|Indivíduo desenvolveu com êxito todas as funções atribuídas, tanto no frontend criando telas para coletar os dados iniciais do usuário, assim como no backend para criação de usuários e login seguindo a arquitetura escolhida|1.0|
+|[Artur Sousa](https://github.com/focarica)|Indivíduo desenvolveu com êxito todas as funções atribuídas, estruturou o projeto inicial, e focou na parte de IA, busca vetorial, para gerar treinos personalizados|1,0|
+|[Thalysson Melo](https://github.com/thalyssonmelo)|Indivíduo desenvolveu com êxito todas as funções atribuídas, tanto no frontend criando telas para coletar os dados iniciais do usuário, assim como no backend para criação de usuários e login seguindo a arquitetura escolhida|1,0|
