@@ -43,3 +43,26 @@
 [Alan Nunes](https://github.com/alannunes73)|Indivíduo desenvolveu com êxito todas as funções atribuídas, focadas no onboarding do usuário, com criação de tela protótipo e filtros no banco de dados|1,0|
 |[Artur Sousa](https://github.com/focarica)|Indivíduo desenvolveu com êxito todas as funções atribuídas, estruturou o projeto inicial, e focou na parte de IA, busca vetorial, para gerar treinos personalizados|1,0|
 |[Thalysson Melo](https://github.com/thalyssonmelo)|Indivíduo desenvolveu com êxito todas as funções atribuídas, tanto no frontend criando telas para coletar os dados iniciais do usuário, assim como no backend para criação de usuários e login seguindo a arquitetura escolhida|1,0|
+
+## Sprint Review
+### Planejado
+- Estruturar o projeto de forma organizada e modularizada para o pleno desenvolvimento
+- Captura de dados específicos para o Usuário com cadastro e login.
+- Tour com tutorial  inicial para familiarizar novos usuários.
+- Geração de treinos personalizados com dados válidos.
+
+### Implementado
+- Projeto com pastas bem organizadas seguindo a arquitetura e padrões escolhidos.
+- Funcionalidade de tour implementada.
+- Funcionalidade de cadastro e login de usuários implementada.
+- Funcionalidade de geração de treinos parcialmente finalizada, faltou expor a API criada para alguma UI.
+
+## Sprint Retrospective
+### Problemas identificados
+- Histórias de usuários muito genéricas, dificultando a quebra em issues individuais.
+- Dificuldade inicial para organização do código e fluxo de trabalho.
+- Algumas issues demoraram mais por conta da necessidade de estudar mais alguma tecnologia.
+
+### Ações de Melhoria
+- Detalhar melhor histórias de usuários e com fluxos menores.
+- Usar a experiência adquirida desta Sprint para superar dificuldade no fluxo de trabalho.
