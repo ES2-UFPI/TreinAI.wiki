@@ -62,7 +62,8 @@
 - Histórias de usuários muito genéricas, dificultando a quebra em issues individuais.
 - Dificuldade inicial para organização do código e fluxo de trabalho.
 - Algumas issues demoraram mais por conta da necessidade de estudar mais alguma tecnologia.
+- Falta de experiência com projetos e organização da equipe.
 
 ### Ações de Melhoria
 - Detalhar melhor histórias de usuários e com fluxos menores.
-- Usar a experiência adquirida desta Sprint para superar dificuldade no fluxo de trabalho.
+- Usar a experiência adquirida desta Sprint para superar as dificuldade no fluxo de trabalho.
