@@ -67,3 +67,36 @@
 ### Ações de Melhoria
 - Detalhar melhor histórias de usuários e com fluxos menores.
 - Usar a experiência adquirida desta Sprint para superar as dificuldade no fluxo de trabalho.
+
+# 2ª Iteração
+
+## Sprint Planning
+
+| Descrição       | Valor                                               |
+| --------------- | --------------------------------------------------- |
+| Data de Início  | 25/06/2026                                          |
+| Data de Término | 09/07/2026                                          |
+| Total de Pontos | 00                                                  |
+| Duração         | 14 dias                                             |
+| Líder           | [Thalysson](https://github.com/thalyssonmelo) |
+
+## Funções
+
+| Função               | Nome                                                |
+| -------------------- | --------------------------------------------------- |
+| Líder, Desenvolvedor | [Thalysson Melo](https://github.com/thalyssonmelo) |
+| Desenvolvedor        | [Artur Sousa](https://github.com/focarica)       |
+| Desenvolvedor        | [Alan Nunes](https://github.com/alannunes73)    |
+
+## Planejamento do Sprint
+
+|História de Usuário|Atividade                                           | Issue | Pontos | Responsável   | Finalizada |
+|-| --------------------------------------------------- | ------ | ------ | ------------- | ---------- |
+|[Analisar treino](https://github.com/ES2-UFPI/TreinAI/issues/4)|                |  [](https://github.com/ES2-UFPI/TreinAI/issues/22)      |   1    | Artur Sousa      |   [ ]     |
+|[Adaptação rotina](https://github.com/ES2-UFPI/TreinAI/issues/21)|Adicionar campo sobre rotina |  [#66](https://github.com/ES2-UFPI/TreinAI/issues/66)      |   3    |   Thalysson   |   [ ]     |
+|[Histórico](https://github.com/ES2-UFPI/TreinAI/issues/9)|         |  []()   |       |     Alan Nunes   |   [ ]     |
+|[Sugestão de carga](https://github.com/ES2-UFPI/TreinAI/issues/15)|Mostrar sugestão de carga na tela de visualização de treino |   [#70](https://github.com/ES2-UFPI/TreinAI/issues/70)  |   3    |   Thalysson  |   [ ]     |
+|[Estimativa de tempo](https://github.com/ES2-UFPI/TreinAI/issues/5)|     | []()    |       |    Artur Sousa             |   [ ]     |
+|[Indicação nivel conhecimento](https://github.com/ES2-UFPI/TreinAI/issues/7)|               |  []()      |      | Alan Nunes      |   []     
+|[Treino sem equipamentos](https://github.com/ES2-UFPI/TreinAI/issues/10)|Ajustar serviço de geração de treinos considerando a modalidade                |  [#40](https://github.com/ES2-UFPI/TreinAI/issues/40)      |   5    | Alan Nunes      |   [ ]     |
+|[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Integração de telas | [#74](https://github.com/ES2-UFPI/TreinAI/issues/74) | 15 | Thalysson | [ ] |
