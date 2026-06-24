@@ -102,5 +102,5 @@
 |[Indicação nivel conhecimento](https://github.com/ES2-UFPI/TreinAI/issues/7)|               |  []()      |      | Alan Nunes      |   []     
 |[Treino sem equipamentos](https://github.com/ES2-UFPI/TreinAI/issues/10)|Ajustar serviço de geração de treinos considerando a modalidade                |  [#40](https://github.com/ES2-UFPI/TreinAI/issues/40)      |   5    | Alan Nunes      |   [ ]     |
 |[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Integração de telas | [#74](https://github.com/ES2-UFPI/TreinAI/issues/74) | 15 | Thalysson | [ ] |
-|-| Configuar deploy da aplicação  |  [#71](https://github.com/ES2-UFPI/TreinAI/issues/71)      |   8    | Artur Sousa      |   [ ]     |
+|[Acesso em qualquer lugar](https://github.com/ES2-UFPI/TreinAI/issues/78)| Configuar deploy da aplicação  |  [#71](https://github.com/ES2-UFPI/TreinAI/issues/71)      |   8    | Artur Sousa      |   [ ]     |
 |-| Corrigir estrutura de pastas  |  [#73](https://github.com/ES2-UFPI/TreinAI/issues/73)      |   5    | Artur Sousa      |   [ ]     |
