@@ -101,6 +101,6 @@
 |[Histórico](https://github.com/ES2-UFPI/TreinAI/issues/9) / [Visualizar treino gerado](https://github.com/ES2-UFPI/TreinAI/issues/76)|Implementar detalhamento do treino dentro do historico    | [#77](https://github.com/ES2-UFPI/TreinAI/issues/77)    |   3    |    Artur Sousa             |   [ ]     |
 |[Indicação nivel conhecimento](https://github.com/ES2-UFPI/TreinAI/issues/7)|Obter nível de experiência do usuário | []()      |   3   |    Alan Nunes   |   []     
 |[Treino sem equipamentos](https://github.com/ES2-UFPI/TreinAI/issues/10)|Ajustar serviço de geração de treinos considerando a modalidade                |  [#40](https://github.com/ES2-UFPI/TreinAI/issues/40)      |   5    | Alan Nunes      |   [ ]     |
-|[Gerar treino inicial personalizado](https://github.com/ES2-UFPI/TreinAI/issues/1)|Integração de telas | [#74](https://github.com/ES2-UFPI/TreinAI/issues/74) | 15 | Thalysson | [ ] |
+|-|Integração de telas | [#74](https://github.com/ES2-UFPI/TreinAI/issues/74) | 15 | Thalysson | [ ] |
 |[Acesso em qualquer lugar](https://github.com/ES2-UFPI/TreinAI/issues/78)| Configuar deploy da aplicação  |  [#71](https://github.com/ES2-UFPI/TreinAI/issues/71)      |   8    | Artur Sousa      |   [ ]     |
 |-| Corrigir estrutura de pastas  |  [#73](https://github.com/ES2-UFPI/TreinAI/issues/73)      |   5    | Artur Sousa      |   [ ]     |
