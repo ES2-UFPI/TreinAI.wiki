@@ -76,7 +76,7 @@
 | --------------- | --------------------------------------------------- |
 | Data de Início  | 25/06/2026                                          |
 | Data de Término | 09/07/2026                                          |
-| Total de Pontos | 60                                                  |
+| Total de Pontos | 61                                                  |
 | Duração         | 14 dias                                             |
 | Líder           | [Thalysson](https://github.com/thalyssonmelo) |
 
@@ -104,3 +104,4 @@
 |[Acesso em qualquer lugar](https://github.com/ES2-UFPI/TreinAI/issues/78)| Configuar deploy da aplicação  |  [#71](https://github.com/ES2-UFPI/TreinAI/issues/71)      |   8    | Artur Sousa      |   [ ]     |
 |-| Corrigir estrutura de pastas  |  [#73](https://github.com/ES2-UFPI/TreinAI/issues/73)      |   5    | Artur Sousa      |   [ ]     |
 |-| Criar tela de dashboard da aplicação | [#72](https://github.com/ES2-UFPI/TreinAI/issues/72)      |   3   |    Alan Nunes   |   [ ]     |
+|-| Corrigir implementação do tour de funcionalidades | [#79](https://github.com/ES2-UFPI/TreinAI/issues/79)      |   1   |    Alan Nunes   |   [ ]     |
