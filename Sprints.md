@@ -100,7 +100,7 @@
 |[Estimativa de tempo](https://github.com/ES2-UFPI/TreinAI/issues/5) / [Visualizar treino gerado](https://github.com/ES2-UFPI/TreinAI/issues/76)| Criar tela de visualização do treino    | [#30](https://github.com/ES2-UFPI/TreinAI/issues/30)    |   8    |    Artur Sousa             |   [x]     |
 |[Histórico](https://github.com/ES2-UFPI/TreinAI/issues/9) / [Visualizar treino gerado](https://github.com/ES2-UFPI/TreinAI/issues/76)|Implementar detalhamento do treino dentro do historico    | [#77](https://github.com/ES2-UFPI/TreinAI/issues/77)    |   3    |    Artur Sousa             |   [ ]     |
 |[Treino sem equipamentos](https://github.com/ES2-UFPI/TreinAI/issues/10)|Ajustar serviço de geração de treinos considerando a modalidade                |  [#40](https://github.com/ES2-UFPI/TreinAI/issues/40)      |   5    | Alan Nunes      |   [ ]     |
-|-|Integração de telas | [#74](https://github.com/ES2-UFPI/TreinAI/issues/74) | 13 | Thalysson | [ ] |
+|-|Integração de telas | [#74](https://github.com/ES2-UFPI/TreinAI/issues/74) | 13 | Thalysson | [x] |
 |[Acesso em qualquer lugar](https://github.com/ES2-UFPI/TreinAI/issues/78)| Configuar deploy da aplicação  |  [#71](https://github.com/ES2-UFPI/TreinAI/issues/71)      |   8    | Artur Sousa      |   [ ]     |
 |-| Corrigir estrutura de pastas  |  [#73](https://github.com/ES2-UFPI/TreinAI/issues/73)      |   5    | Artur Sousa      |   [x]     |
 |[Pagina Inicial](https://github.com/ES2-UFPI/TreinAI/issues/80)| Criar tela de dashboard da aplicação | [#72](https://github.com/ES2-UFPI/TreinAI/issues/72)      |   3   |    Alan Nunes   |   [ ]     |
