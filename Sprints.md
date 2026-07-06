@@ -112,10 +112,16 @@
 ### Planejado
 - Deploy da aplicação
 - Tela para gerar treinos com possibilidade de analisar e gerar novos treinos
+- Dashboard da aplicação
+- Histórico de treinos do usuário
+- Ajustes na geração de treinos considerando a modalidade
 
 ### Implementado
 - Funcionalidade de geração de treinos completa.
 - Aplicação acessível de qualquer lugar.
+- Dashboard da aplicação desenvolvido.
+- Implementação da seção de histórico de treinos, permitindo associar um usuário a zero ou mais treinos.
+- Ajuste no serviço de geração de treinos para considerar a modalidade escolhida (com ou sem equipamento).
 
 ### Arquitetura e Padrões de Projeto
 O sistema segue arquitetura em camadas, organizada em Controller > Service > Domain > Repository. A comunicação entre camadas obedece regras de dependência: Controllers acessam apenas Services, Services acessam Repository e Domain, e o Domain é independente.
