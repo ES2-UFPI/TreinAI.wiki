@@ -105,3 +105,6 @@
 |-| Corrigir estrutura de pastas  |  [#73](https://github.com/ES2-UFPI/TreinAI/issues/73)      |   5    | Artur Sousa      |   [x]     |
 |[Pagina Inicial](https://github.com/ES2-UFPI/TreinAI/issues/80)| Criar tela de dashboard da aplicação | [#72](https://github.com/ES2-UFPI/TreinAI/issues/72)      |   3   |    Alan Nunes   |   [x]     |
 |-| Corrigir implementação do tour de funcionalidades | [#79](https://github.com/ES2-UFPI/TreinAI/issues/79)      |   1   |    Alan Nunes   |   [x]     |
+
+
+## Sprint Review
