@@ -108,3 +108,29 @@
 
 
 ## Sprint Review
+
+### Arquitetura e Padrões de Projeto
+O sistema segue arquitetura em camadas, organizada em Controller > Service > Domain > Repository. A comunicação entre camadas obedece regras de dependência: Controllers acessam apenas Services, Services acessam Repository e Domain, e o Domain é independente.
+
+<img width="510" height="904" alt="image" src="https://github.com/user-attachments/assets/18c1405f-38ce-4e86-be59-ea3a773718d9" />
+<img width="510" height="704" alt="image" src="https://github.com/user-attachments/assets/95a4be81-493c-4468-a21d-c3238b7b3022" />
+
+**Padrões aplicados no projeto de maneira explicita:**
+- **Facade** (`LLMFacade`): Encapsula a comunicação com as LLMs e a recuperação de contexto via RAG Engine, abstraindo montagem de prompt, chamadas HTTP e busca vetorial no Vector Store (pgvector).
+- **Factory** (`WorkoutFactory`): Centraliza a criação de objetos `Workout` e `WorkoutExercise`, garantindo consistência na estrutura de treinos salvos e recuperados.
+
+
+### Testes e Integração Contínua
+- **CI-PR (.github/workflows/ci-pr.yml)**: Executa validações automatizadas (como linting e testes) a cada Pull Request, garantindo a integridade do código do monorepo antes de qualquer merge na branch principal.
+
+- **Deploy Frontend (.github/workflows/deploy-front.yml)**: Realiza o build estático do React Native Expo e publica os artefatos diretamente no GitHub Pages, gerenciando a configuração de ambiente e diretórios base (.nojekyll).
+
+- **Deploy Backend (.github/workflows/deploy-back.yml)**: Instalação do CLI do Raliway no runner do Actions e envio do código da API a partir do diretório backend/ de forma automatizada via token.
+
+- **Dockerfile**: Containeriza a aplicação FastAPI.
+
+
+#### Testes
+| Responsavel | Pull Request |
+|-|-|
+| Artur Sousa | [Implementação do detalhamento de treino dentro do histórico](https://github.com/ES2-UFPI/TreinAI/pull/86) |
