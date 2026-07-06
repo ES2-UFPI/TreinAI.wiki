@@ -109,6 +109,14 @@
 
 ## Sprint Review
 
+### Planejado
+- Deploy da aplicação
+- Tela para gerar treinos com possibilidade de analisar e gerar novos treinos
+
+### Implementado
+- Funcionalidade de geração de treinos completa.
+- Aplicação acessível de qualquer lugar.
+
 ### Arquitetura e Padrões de Projeto
 O sistema segue arquitetura em camadas, organizada em Controller > Service > Domain > Repository. A comunicação entre camadas obedece regras de dependência: Controllers acessam apenas Services, Services acessam Repository e Domain, e o Domain é independente.
 
@@ -134,3 +142,5 @@ O sistema segue arquitetura em camadas, organizada em Controller > Service > Dom
 | Responsavel | Pull Request |
 |-|-|
 | Artur Sousa | [Implementação do detalhamento de treino dentro do histórico](https://github.com/ES2-UFPI/TreinAI/pull/86) |
+
+## Sprint Retrospective
