@@ -142,5 +142,6 @@ O sistema segue arquitetura em camadas, organizada em Controller > Service > Dom
 | Responsavel | Pull Request |
 |-|-|
 | Artur Sousa | [Implementação do detalhamento de treino dentro do histórico](https://github.com/ES2-UFPI/TreinAI/pull/86) |
+| Alan Nunes  | [Ajustar serviço de geração de treinos considerando a modalidade](https://github.com/ES2-UFPI/TreinAI/pull/91) |
 
 ## Sprint Retrospective
