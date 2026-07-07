@@ -158,3 +158,16 @@ O sistema segue arquitetura em camadas, organizada em Controller > Service > Dom
 | Thalysson  | [Implementação funcionalidade sobre informar rotina](https://github.com/ES2-UFPI/TreinAI/pull/94) |
 
 ## Sprint Retrospective
+### Problemas identificados
+- Organização confusa por conta de dependencias entre issues;
+- Dificuldade em entender como a comunicacão com o modelo funcionava de IA funcionava. (Nuvem e Local);
+- Historias de Usuarios criada no inicio ficaram confusa ao longo do tempo;
+
+### Ações de Melhoria
+- Melhorar organização das issues;
+- Planejamento da Sprint mais detalhado para não se tornarem confusas;
+- Melhorar comunicação entre a equipe;
+
+## Retrospectiva Geral
+- Muitos conteudos no inicio da disciplina pode deixar o inicio do desenvolvimento confuso.
+- A semelhança com um fluxo de trabalho real auxilia muito o aprendizado e como trabalhar em equipe.
