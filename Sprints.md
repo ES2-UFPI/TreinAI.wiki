@@ -171,3 +171,5 @@ O sistema segue arquitetura em camadas, organizada em Controller > Service > Dom
 ## Retrospectiva Geral
 - Muitos conteudos no inicio da disciplina pode deixar o inicio do desenvolvimento confuso.
 - A semelhança com um fluxo de trabalho real auxilia muito o aprendizado e como trabalhar em equipe.
+- Aprendizado sobre Github Actions.
+
