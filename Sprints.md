@@ -172,4 +172,7 @@ O sistema segue arquitetura em camadas, organizada em Controller > Service > Dom
 - Muitos conteudos no inicio da disciplina pode deixar o inicio do desenvolvimento confuso.
 - A semelhança com um fluxo de trabalho real auxilia muito o aprendizado e como trabalhar em equipe.
 - Aprendizado sobre Github Actions.
+- Aprendizado prático sobre as ferramentas e funcionalidades do Git e do GitHub.
+- Dificuldade em compreender a parte relacionada às issues e aos commits. Acredito que uma explicação mais detalhada desses tópicos seria importante para facilitar o aprendizado das próximas turmas.
+
 
