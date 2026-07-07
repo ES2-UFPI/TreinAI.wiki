@@ -136,8 +136,8 @@ O sistema segue arquitetura em camadas, organizada em Controller > Service > Dom
 <img width="510" height="704" alt="image" src="https://github.com/user-attachments/assets/95a4be81-493c-4468-a21d-c3238b7b3022" />
 
 **Padrões aplicados no projeto de maneira explicita:**
-- **Facade** (`LLMFacade`): Encapsula a comunicação com as LLMs e a recuperação de contexto via RAG Engine, abstraindo montagem de prompt, chamadas HTTP e busca vetorial no Vector Store (pgvector).
-- **Factory** (`WorkoutFactory`): Centraliza a criação de objetos `Workout` e `WorkoutExercise`, garantindo consistência na estrutura de treinos salvos e recuperados.
+- **Facade** ([Arquivo LLMFacade](https://github.com/ES2-UFPI/TreinAI/blob/main/backend/services/llm_facade.py)): Encapsula a comunicação com as LLMs e a recuperação de contexto via RAG Engine, abstraindo montagem de prompt, chamadas HTTP e busca vetorial no Vector Store (pgvector).
+- **Factory** ([Arquivo WorkoutFactory](https://github.com/ES2-UFPI/TreinAI/blob/main/backend/services/workout_factory.py)): Centraliza a criação de objetos `Workout` e `WorkoutExercise`, garantindo consistência na estrutura de treinos salvos e recuperados.
 
 
 ### Testes e Integração Contínua
