@@ -106,6 +106,12 @@
 |[Pagina Inicial](https://github.com/ES2-UFPI/TreinAI/issues/80)| Criar tela de dashboard da aplicação | [#72](https://github.com/ES2-UFPI/TreinAI/issues/72)      |   3   |    Alan Nunes   |   [x]     |
 |-| Corrigir implementação do tour de funcionalidades | [#79](https://github.com/ES2-UFPI/TreinAI/issues/79)      |   1   |    Alan Nunes   |   [x]     |
 
+## Avaliação do Desempenho
+|Membro| Desempenho| Avaliação|
+|-|-|-|
+[Alan Nunes](https://github.com/alannunes73)|Desenvolveu com êxito todas as atividades atribuídas, incluindo a implementação da visualização do histórico de treinos, o ajuste do serviço de geração de treinos de acordo com a modalidade, a criação da tela de dashboard da aplicação e a correção da implementação do tour de funcionalidades.|1,0|
+|[Artur Sousa](https://github.com/focarica)|Desenvolveu com êxito todas as atividades atribuídas, implementando a funcionalidade de análise do treino após sua geração, a possibilidade de gerar um novo treino com base na análise do usuário, a tela de visualização de treinos, o detalhamento dos treinos no histórico, a configuração do deploy da aplicação e a reorganização da estrutura de pastas do projeto.|1,0|
+|[Thalysson Melo](https://github.com/thalyssonmelo)|Desenvolveu com êxito todas as atividades atribuídas, implementando a funcionalidade que permite ao usuário ajustar o treino conforme sua rotina, a sugestão de carga na tela de visualização do treino, além da integração entre todas as telas da aplicação e da configuração das rotas de navegação.|1,0|
 
 ## Sprint Review
 
